@@ -49,7 +49,7 @@ read temp
 ```
 Uses the unit returned by [`read unit`](#get-temperature-unit).
 
-## Is the sous vide running?
+## Get running state
 ```text
 status
 ```
