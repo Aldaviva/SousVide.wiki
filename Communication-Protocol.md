@@ -1,4 +1,4 @@
-## Connection
+# Connection
 - Bluetooth LE
 - Device name: `Anova`
 - Pairing code: `0000`
@@ -11,10 +11,10 @@
     - Responses are not correlated to requests, so concurrent requests must be sent in serial (must not overlap in time) instead of sent in parallel, so you can tell which response goes to each request
 - All values are transmitted as ASCII strings terminated with a carriage return (CR, \r, 0x0d)
 
-## Commands
+# Commands
 The first line is the request, and the second line is an example response.
 
-### Get temperature unit
+## Get temperature unit
 ```text
 read unit
 ```
@@ -22,7 +22,7 @@ read unit
 f
 ```
 
-### Get desired temperature
+## Get desired temperature
 ```text
 read set temp
 ```
@@ -30,7 +30,7 @@ read set temp
 145.0
 ```
 
-### Get actual temperature
+## Get actual temperature
 ```text
 read temp
 ```
@@ -38,18 +38,44 @@ read temp
 73.4
 ```
 
-### Is the sous vide running?
+## Is the sous vide running?
 ```text
 status
 ```
 ```text
-stoppped
+stopped
 ```
 
-### Start running
+## Start running
 ```text
 start
 ```
 ```text
 start
 ```
+
+## Stop running
+🛠 Need to investigate: requires a pot of water because the sous vide refuses to start if it's not submerged
+
+## Set timer duration
+```text
+set timer 10
+```
+The argument is the number of minutes.
+```text
+10
+```
+
+## Start timer
+```text
+start time
+```
+🛠 Need to investigate: there doesn't seem to be a response to this request.
+
+## Stop timer
+```text
+stop time
+```
+```text
+stop time
+```text
