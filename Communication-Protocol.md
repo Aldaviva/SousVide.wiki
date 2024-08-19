@@ -3,18 +3,21 @@
 - Device name: `Anova`
 - Pairing code: `0000`
 - GATT (Generic Attribute Protocol)
-- Service: `0xffe0`
-- Characteristic: `0xffe1`
-- Request/response model
+- Service: `0xffe0` (`{0000ffe0-0000-1000-8000-00805f9b34fb}`)
+- Characteristic: `0xffe1` (`{0000ffe1-0000-1000-8000-00805f9b34fb}`)
+- Request-response model
     - Requests are fire-and-forget writes to the characteristic value
     - Responses are value change notifications
-    - Responses are not correlated to requests, so concurrent requests must be sent in serial (must not overlap in time) instead of sent in parallel, so you can tell which response goes to each request
+    - Responses are not explicitly correlated to requests, so concurrent requests must be sent in serial (must not overlap in time) instead of sent in parallel, so you can tell which response goes to each request
 - All values are transmitted as ASCII strings terminated with a carriage return (CR, \r, `0x0d`)
 
 # Commands
 The first line is the request, and the second line is an example response.
 
-## Get temperature unit
+## Temperature
+
+### Unit
+#### Get
 ```text
 read unit
 ```
@@ -22,7 +25,9 @@ read unit
 f
 ```
 
-## Get desired temperature
+### Desired temperature
+
+#### Get
 ```text
 read set temp
 ```
@@ -31,7 +36,7 @@ read set temp
 ```
 Uses the unit returned by [`read unit`](#get-temperature-unit).
 
-## Set desired temperature
+#### Set
 ```text
 set temp 135
 ```
@@ -40,7 +45,8 @@ Uses the unit returned by [`read unit`](#get-temperature-unit).
 135.0
 ```
 
-## Get actual temperature
+### Actual temperature
+#### Get
 ```text
 read temp
 ```
@@ -49,7 +55,8 @@ read temp
 ```
 Uses the unit returned by [`read unit`](#get-temperature-unit).
 
-## Get running state
+### Running state
+#### Get
 ```text
 status
 ```
@@ -58,7 +65,7 @@ stopped
 ```
 🛠 Need to investigate: requires a pot of water because the sous vide refuses to start if it's not submerged
 
-## Start running
+#### Start
 ```text
 start
 ```
@@ -66,10 +73,11 @@ start
 start
 ```
 
-## Stop running
+#### Stop
 🛠 Need to investigate: requires a pot of water because the sous vide refuses to start if it's not submerged
 
-## Set timer duration
+### Timer
+#### Set duration
 ```text
 set timer 10
 ```
@@ -78,13 +86,13 @@ The argument is the number of minutes.
 10
 ```
 
-## Start timer
+#### Start
 ```text
 start time
 ```
 🛠 Need to investigate: there doesn't seem to be a response to this request.
 
-## Stop timer
+#### Stop
 ```text
 stop time
 ```
