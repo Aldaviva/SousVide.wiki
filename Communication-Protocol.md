@@ -1,3 +1,5 @@
+This page documents the communication protocol between an Anova Precision Cooker sous vide and a Bluetooth host like a phone or computer.
+
 # Connection
 - Bluetooth LE
 - Device name: `Anova`
