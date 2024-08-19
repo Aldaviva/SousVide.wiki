@@ -4,13 +4,13 @@ This page documents the communication protocol between an Anova Precision Cooker
 - Bluetooth LE
 - Device name: `Anova`
 - Pairing code: `0000`
-- GATT (Generic Attribute Protocol)
-- Service: `0xffe0` (`{0000ffe0-0000-1000-8000-00805f9b34fb}`)
-- Characteristic: `0xffe1` (`{0000ffe1-0000-1000-8000-00805f9b34fb}`)
+- [GATT (Generic Attribute Profile)](https://learn.adafruit.com/introduction-to-bluetooth-low-energy/gatt)
+- Service: `0xffe0` (UUID: `{0000ffe0-0000-1000-8000-00805f9b34fb}`)
+- Characteristic: `0xffe1` (UUID: `{0000ffe1-0000-1000-8000-00805f9b34fb}`)
 - Request-response model
-    - Requests are fire-and-forget writes to the characteristic value
-    - Responses are value change notifications
-    - Responses are not explicitly correlated to requests, so concurrent requests must be sent in serial (must not overlap in time) instead of sent in parallel, so you can tell which response goes to each request
+    - Requests are fire-and-forget writes to the characteristic's value
+    - Responses are value change notifications from the characteristic
+    - Responses are not explicitly correlated to requests using a unique request ID or inline response, so concurrent requests must be sent in serial (must not overlap in time) instead of being sent in parallel, so you can tell which response goes to which request
 - All values are transmitted as ASCII strings terminated with a carriage return (CR, \r, `0x0d`)
 
 # Commands
