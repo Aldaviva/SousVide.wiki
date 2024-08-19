@@ -2,21 +2,21 @@ This page describes the techniques used to understand the BLE [Communication Pro
 
 # Requirements
 - Android device
-    - tested on Google Pixel 5a running Android 14
+    - Tested on Google Pixel 5a running Android 14
 - Computer running Windows, Linux, or Mac OS
-    - tested on Windows 10
+    - Tested on Windows 10
+- [Android SDK Platform Tools](https://developer.android.com/studio#command-line-tools-only) installed on your `PATH`
 - [Wireshark](https://www.wireshark.org/download.html)
     - Online capture requires you to enable the optional component `Androiddump` during Wireshark installation. Otherwise, you will only be able to analyze Bluetooth dumps captured by the Android OS offline, which is more annoying.
 - [Anova](https://anovaculinary.com) Precision Cooker sous vide
 - [Anova Android app](https://play.google.com/store/apps/details?id=com.anovaculinary.android) ([old versions](https://apkpure.com/anova-culinary/com.anovaculinary.android/versions) because [Bluetooth control will be removed in September 2025](https://support.anovaculinary.com/hc/en-us/articles/27322197681165-The-Original-Anova-Precision-Cooker-Bluetooth-Bluetooth-WIFI-remote-connectivity-sunsetting))
-    - tested with 3.4.11
+    - Tested on 3.4.11
 
 # Capture
 1. Enable Developer Mode on your Android device.
     1. Go to Settings › About phone and tap on **Build number** 8 times.
     1. Go to Settings › System › Developer options › Debugging and enable **USB debugging**.
 1. Connect your Android device to your computer with a USB cable.
-1. Install Android Command Line Tools, available with the [standalone Android SDK Platform Tools](https://developer.android.com/studio#command-line-tools-only) or [Android Studio](https://developer.android.com/studio).
 1. Run `adb devices` to make sure ADB can connect to your device. If prompted, accept the permissions prompt on your phone to allow debugging from your computer.
 
 ## Online capture
