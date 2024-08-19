@@ -10,7 +10,7 @@ This page documents the communication protocol between an Anova Precision Cooker
 - Request-response model
     - Requests are fire-and-forget writes to the characteristic's value
     - Responses are value change notifications from the characteristic
-    - There are no unprompted subscription callbacks, so each value must be repeatedly polled in a loop
+    - There are no unprompted subscription callbacks, so each value you want to monitor in an ongoing fashion must be repeatedly polled in a loop
     - Responses are not explicitly correlated to requests using a unique request ID or inline response, so concurrent requests must be sent in serial (must not overlap in time) instead of being sent in parallel, so you can tell which response goes to which request
 - All values are transmitted as ASCII strings terminated with a carriage return (CR, \r, `0x0d`)
 
