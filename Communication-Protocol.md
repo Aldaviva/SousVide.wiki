@@ -34,13 +34,13 @@ read set temp
 ```
 145.0
 ```
-Uses the unit returned by [`read unit`](#get-temperature-unit).
+Uses the unit returned by [`read unit`](#get).
 
 #### Set
 ```text
 set temp 135
 ```
-Uses the unit returned by [`read unit`](#get-temperature-unit).
+Uses the unit returned by [`read unit`](#get).
 ```text
 135.0
 ```
@@ -53,7 +53,7 @@ read temp
 ```text
 73.4
 ```
-Uses the unit returned by [`read unit`](#get-temperature-unit).
+Uses the unit returned by [`read unit`](#get).
 
 ## Running state
 ### Get
@@ -77,7 +77,7 @@ start
 🛠 Need to investigate: requires a pot of water because the sous vide refuses to start if it's not submerged
 
 ## Timer
-### Set duration
+### Set
 ```text
 set timer 10
 ```
