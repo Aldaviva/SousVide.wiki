@@ -1,1 +1,1 @@
-* [Communication Protocol](../Communication-Protocol)
+* [Communication Protocol](Communication-Protocol)
