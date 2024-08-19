@@ -19,7 +19,7 @@ The first line is the request, and the second line is an example response.
 ## Temperature
 
 ### Unit
-#### Get
+#### get
 ```text
 read unit
 ```
@@ -29,7 +29,7 @@ f
 
 ### Desired temperature
 
-#### Get
+#### get
 ```text
 read set temp
 ```
@@ -38,7 +38,7 @@ read set temp
 ```
 Uses the unit returned by [`read unit`](#get).
 
-#### Set
+#### set
 ```text
 set temp 135
 ```
@@ -48,7 +48,7 @@ Uses the unit returned by [`read unit`](#get).
 ```
 
 ### Actual temperature
-#### Get
+#### get
 ```text
 read temp
 ```
@@ -58,7 +58,7 @@ read temp
 Uses the unit returned by [`read unit`](#get).
 
 ## Running state
-### Get
+### get
 ```text
 status
 ```
@@ -67,7 +67,7 @@ stopped
 ```
 🛠 Need to investigate: requires a pot of water because the sous vide refuses to start if it's not submerged
 
-### Start
+### start
 ```text
 start
 ```
@@ -75,11 +75,11 @@ start
 start
 ```
 
-### Stop
+### stop
 🛠 Need to investigate: requires a pot of water because the sous vide refuses to start if it's not submerged
 
 ## Timer
-### Set
+### set
 ```text
 set timer 10
 ```
@@ -88,13 +88,13 @@ The argument is the number of minutes.
 10
 ```
 
-### Start
+### start
 ```text
 start time
 ```
 🛠 Need to investigate: there doesn't seem to be a response to this request.
 
-### Stop
+### stop
 ```text
 stop time
 ```
