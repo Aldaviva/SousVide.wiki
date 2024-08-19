@@ -1,1 +1,1 @@
-Welcome to the SousVide wiki!
+* [Communication Protocol](../Communication-Protocol)
