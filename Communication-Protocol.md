@@ -1,7 +1,7 @@
 This page documents the communication protocol between an Anova Precision Cooker sous vide and a Bluetooth host like a phone or computer.
 
 # Connection
-- Bluetooth LE
+- [Bluetooth Low Energy](https://learn.adafruit.com/introduction-to-bluetooth-low-energy)
 - Device name: `Anova`
 - Pairing code: `0000`
 - [GATT (Generic Attribute Profile)](https://learn.adafruit.com/introduction-to-bluetooth-low-energy/gatt)
