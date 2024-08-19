@@ -55,8 +55,8 @@ read temp
 ```
 Uses the unit returned by [`read unit`](#get-temperature-unit).
 
-### Running state
-#### Get
+## Running state
+### Get
 ```text
 status
 ```
@@ -65,7 +65,7 @@ stopped
 ```
 🛠 Need to investigate: requires a pot of water because the sous vide refuses to start if it's not submerged
 
-#### Start
+### Start
 ```text
 start
 ```
@@ -73,11 +73,11 @@ start
 start
 ```
 
-#### Stop
+### Stop
 🛠 Need to investigate: requires a pot of water because the sous vide refuses to start if it's not submerged
 
-### Timer
-#### Set duration
+## Timer
+### Set duration
 ```text
 set timer 10
 ```
@@ -86,13 +86,13 @@ The argument is the number of minutes.
 10
 ```
 
-#### Start
+### Start
 ```text
 start time
 ```
 🛠 Need to investigate: there doesn't seem to be a response to this request.
 
-#### Stop
+### Stop
 ```text
 stop time
 ```
