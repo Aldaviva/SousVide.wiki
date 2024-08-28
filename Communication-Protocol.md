@@ -66,7 +66,7 @@ status
 ```text
 stopped
 ```
-🛠 Need to investigate: requires a pot of water because the sous vide refuses to start if it's not submerged
+🛠 Need to investigate: what is the response message when the device is running?
 
 ### start
 ```text
@@ -77,7 +77,7 @@ start
 ```
 
 ### stop
-🛠 Need to investigate: requires a pot of water because the sous vide refuses to start if it's not submerged
+🛠 Need to investigate: what is the command to stop the device, and what is the response?
 
 ## Timer
 ### set
@@ -93,7 +93,7 @@ The argument is the number of minutes.
 ```text
 start time
 ```
-🛠 Need to investigate: there doesn't seem to be a response to this request.
+🛠 Want to confirm: there doesn't seem to be a response to this request, unlike every other request, which seems strange.
 
 ### stop
 ```text
