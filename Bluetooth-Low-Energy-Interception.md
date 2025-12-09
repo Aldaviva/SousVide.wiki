@@ -43,7 +43,7 @@ This page describes the techniques used to understand the BLE [Communication Pro
     btatt.opcode == 0x52 || btatt.opcode == 0x1b
     ```
 1. You can color requests and responses differently so you can visually identify the message flow.
-    1. Find a packet where the Bluetooth Attribute Protocol's Opcode is `Write Command (0x25)`, right click on the Opcode in the packet details panel, choose **Colorize with Filter**, and pick a color for requests.
+    1. Find a packet where the Bluetooth Attribute Protocol's Opcode is `Write Command (0x52)`, right click on the Opcode in the packet details panel, choose **Colorize with Filter**, and pick a color for requests.
     1. Repeat the previous step for the `Handle Value Notification (0x1b)` Opcode, choosing a different color for responses.
 1. You can show the payload text in the packet list's Info column so you can visually scan the message contents.
     1. In the Bluetooth Attribute Protocol in the packet details panel, right click Value, and choose **Decode As…**
